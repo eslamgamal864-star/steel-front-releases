@@ -1,0 +1,6 @@
+{
+  "version": "1.2.0",
+  "notes": "أول نسخة بالتحديث التلقائي.",
+  "mac_arm64": { "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.2.0/Steel-Front-Apple-M.zip", "sha256": "7a27bb37ca6e49995507b7ab52ee7a09c84d1b01e1a5dd42b2f5e8f90f4eddcd" },
+  "mac_x64":   { "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.2.0/Steel-Front-Intel.zip",   "sha256": "f0698c6127a90771e52ec4825aae3343040fd4275731839d2e2a9ccdc5ae91d4" }
+}
