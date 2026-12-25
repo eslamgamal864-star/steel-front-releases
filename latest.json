@@ -1,6 +1,14 @@
 {
-  "version": "1.2.0",
-  "notes": "أول نسخة بالتحديث التلقائي.",
-  "mac_arm64": { "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.2.0/Steel-Front-Apple-M.zip", "sha256": "7a27bb37ca6e49995507b7ab52ee7a09c84d1b01e1a5dd42b2f5e8f90f4eddcd" },
-  "mac_x64":   { "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.2.0/Steel-Front-Intel.zip",   "sha256": "f0698c6127a90771e52ec4825aae3343040fd4275731839d2e2a9ccdc5ae91d4" }
+  "version": "1.5.1",
+  "notes": "خريطة جديدة: جزر وكباري وبحر.\nسلاح بحري كامل: لانشات وفرقاطات وغواصات وحاملة طائرات.\nدبابات ومدرعات وقوايم بشكل جديد.\nالبترول بدل الدهب.\nمركز الأبحاث بيصلّح المباني لوحده.\nالرسومات بتتغيّر من جوّه الماتش.\nانفجارات وأصوات جديدة.",
+  "mac_arm64": {
+    "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.5.1/Steel-Front-Apple-M.zip",
+    "sha256": "0089edb1beac4e14599d21f51b36511c85c60efffd70c423f442b2fb12d8acac"
+  },
+  "bashbosh": {
+    "game": "steel-front",
+    "version": "1.5.1",
+    "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.5.1/Steel-Front.bbpkg",
+    "sha256": "ef2a6445d4b22bcdda4c4bf56884b25e181847a690c091716b2e97973e44369f"
+  }
 }
