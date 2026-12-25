@@ -1,14 +1,8 @@
 {
-  "version": "1.5.1",
-  "notes": "خريطة جديدة: جزر وكباري وبحر.\nسلاح بحري كامل: لانشات وفرقاطات وغواصات وحاملة طائرات.\nدبابات ومدرعات وقوايم بشكل جديد.\nالبترول بدل الدهب.\nمركز الأبحاث بيصلّح المباني لوحده.\nالرسومات بتتغيّر من جوّه الماتش.\nانفجارات وأصوات جديدة.",
+  "version": "1.5.2",
+  "notes": "اللعبة أخف في المعارك الكبيرة.\nقاعدة الكمبيوتر بشوارع واسعة وجيشه مش بيتكدّس.\nأسعار أقل للمباني والوحدات.\nطابور إنتاج من غير حد.\nالتيتان والقوتين الخاصتين للجيشين.\nدفاع أقوى وتنبيهات لما قاعدتك تتهاجم.\nأي جيش بأي لون من الأربعة.",
   "mac_arm64": {
-    "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.5.1/Steel-Front-Apple-M.zip",
-    "sha256": "0089edb1beac4e14599d21f51b36511c85c60efffd70c423f442b2fb12d8acac"
-  },
-  "bashbosh": {
-    "game": "steel-front",
-    "version": "1.5.1",
-    "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.5.1/Steel-Front.bbpkg",
-    "sha256": "ef2a6445d4b22bcdda4c4bf56884b25e181847a690c091716b2e97973e44369f"
+    "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.5.2/Steel-Front-Apple-M.zip",
+    "sha256": "370ac32195d2e07ae5a4531df9c4671909eee86ce7029abd0d9f837c2e795d51"
   }
 }
