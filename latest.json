@@ -1,8 +1,14 @@
 {
-  "version": "1.5.2",
-  "notes": "اللعبة أخف في المعارك الكبيرة.\nقاعدة الكمبيوتر بشوارع واسعة وجيشه مش بيتكدّس.\nأسعار أقل للمباني والوحدات.\nطابور إنتاج من غير حد.\nالتيتان والقوتين الخاصتين للجيشين.\nدفاع أقوى وتنبيهات لما قاعدتك تتهاجم.\nأي جيش بأي لون من الأربعة.",
+  "version": "1.6.0",
+  "notes": "العب أونلاين مع أي حد معاه اللعبة، من أي مكان.\nغرف مفتوحة للكل، أو خاصة بكود تنسخه لصحابك.\nزرار «جاهز» لكل لاعب قبل ما المعركة تبدأ.\nلو النت قطع ثواني، بترجع لنفس الماتش.\nنسخة لـWindows لأول مرة.",
   "mac_arm64": {
-    "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.5.2/Steel-Front-Apple-M.zip",
-    "sha256": "370ac32195d2e07ae5a4531df9c4671909eee86ce7029abd0d9f837c2e795d51"
+    "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.6.0/Steel-Front-Apple-M.zip",
+    "sha256": "ba841ba2559b5a97360ef0eff66398240f8f67652e7a0c18d4af846cd9f49d15",
+    "size": 225515446
+  },
+  "win_x64": {
+    "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.6.0/Steel-Front-Windows.zip",
+    "sha256": "bcc5568673a903c048dcb7995e33a165de89696af9d07129daac707e3128f5ff",
+    "size": 237001507
   }
 }
