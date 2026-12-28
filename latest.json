@@ -1,14 +1,12 @@
 {
-  "version": "1.6.0",
-  "notes": "العب أونلاين مع أي حد معاه اللعبة، من أي مكان.\nغرف مفتوحة للكل، أو خاصة بكود تنسخه لصحابك.\nزرار «جاهز» لكل لاعب قبل ما المعركة تبدأ.\nلو النت قطع ثواني، بترجع لنفس الماتش.\nنسخة لـWindows لأول مرة.",
+  "version": "1.6.1",
+  "notes": "خريطة الجزر اتجددت: كباري وطرق أوسع، ومساحة أكبر للدبابات.\nالمراكب بقت تحافظ على مسافة بينها، ومركب الإنزال بيقف على الشط ويستنى قواتك.\nالغواصة بقت مستخبية بجد: الفرقاطة بس اللي بتكشفها تحت المية.\nالكمبيوتر أسهل، خصوصًا على «سهل».\nالقوات بترد على اللي يضربها في الطريق، والمدافعين بيحرسوا القاعدة بعد الهجوم.\nالمعارك الكبيرة أخف، والتحديثات الجاية حجمها أصغر بكتير.",
   "mac_arm64": {
-    "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.6.0/Steel-Front-Apple-M.zip",
-    "sha256": "ba841ba2559b5a97360ef0eff66398240f8f67652e7a0c18d4af846cd9f49d15",
-    "size": 225515446
+    "url": "https://files.steel-front.workers.dev/latest/Steel-Front-Apple-M.zip",
+    "size": 216334003
   },
   "win_x64": {
-    "url": "https://github.com/eslamgamal864-star/steel-front-releases/releases/download/v1.6.0/Steel-Front-Windows.zip",
-    "sha256": "bcc5568673a903c048dcb7995e33a165de89696af9d07129daac707e3128f5ff",
-    "size": 237001507
+    "url": "https://files.steel-front.workers.dev/latest/Steel-Front-Windows.zip",
+    "size": 227824292
   }
 }
